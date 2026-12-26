@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  background: #12161c;
+  color: #f2f4f7;
+  font-family: system-ui, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 440px;
+  padding: 2.5rem 2rem;
+  background: #1c222b;
+  border: 1px solid #2c3541;
+  border-radius: 16px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #a3aebd;
+}
+
+.stopwatch {
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem 0 2rem;
+  font-size: clamp(3rem, 15vw, 4.5rem);
+  font-weight: 600;
+  line-height: 1.1;
+  /* Alle Ziffern gleich breit, damit die Anzeige nicht wackelt */
+  font-variant-numeric: tabular-nums;
+}
+
+/* Platz für zwei Ziffern reservieren */
+.stopwatch span {
+  min-width: 2ch;
+}
+
+#milliseconds {
+  color: #ffb454;
+}
+
+.buttons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+button {
+  flex: 1;
+  padding: 0.75rem 0;
+  border: none;
+  border-radius: 8px;
+  background: #2f3947;
+  color: #f2f4f7;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s;
+}
+
+button:hover {
+  filter: brightness(1.15);
+}
+
+button:active {
+  filter: brightness(0.9);
+}
+
+button:focus-visible {
+  outline: 3px solid #ffb454;
+  outline-offset: 2px;
+}
+
+#start {
+  background: #3ecf8e;
+  color: #0c2419;
+}
+
+#stop {
+  background: #f0616d;
+  color: #2b0a0d;
+}
